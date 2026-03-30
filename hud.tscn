@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://m7pb3vmr0pl3"]
+
+[ext_resource type="Script" uid="uid://bf1yx1opsbvye" path="res://hud.gd" id="1_37p78"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_37p78"]
+font_size = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_64ctp"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1115199022]
+script = ExtResource("1_37p78")
+
+[node name="FlowerLabel" type="Label" parent="." unique_id=973162655]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "FLOWERS:00"
+label_settings = SubResource("LabelSettings_37p78")
+
+[node name="StatusLabel" type="Label" parent="." unique_id=1211029025]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+label_settings = SubResource("LabelSettings_64ctp")

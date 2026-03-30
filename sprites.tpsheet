@@ -1,0 +1,303 @@
+{
+	"textures": [
+		{
+			"image": "sprites.png",
+			"size": {
+				"w": 63,
+				"h": 281
+			},
+			"sprites": [
+				{
+					"filename": "Block.png",
+					"region": {
+						"x": 1,
+						"y": 1,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Flower.png",
+					"region": {
+						"x": 35,
+						"y": 1,
+						"w": 27,
+						"h": 32
+					},
+					"margin": {
+						"x": 4,
+						"y": 0,
+						"w": 5,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Brick.png",
+					"region": {
+						"x": 1,
+						"y": 35,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player_Base.png",
+					"region": {
+						"x": 35,
+						"y": 35,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Player_Idol_01.png",
+					"region": {
+						"x": 35,
+						"y": 66,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "power_up.png",
+					"region": {
+						"x": 1,
+						"y": 69,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player_Idol_02.png",
+					"region": {
+						"x": 35,
+						"y": 97,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "power_up_used.png",
+					"region": {
+						"x": 1,
+						"y": 103,
+						"w": 32,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Player_Idol_03.png",
+					"region": {
+						"x": 35,
+						"y": 128,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Player_Running_02.png",
+					"region": {
+						"x": 1,
+						"y": 137,
+						"w": 30,
+						"h": 29
+					},
+					"margin": {
+						"x": 2,
+						"y": 3,
+						"w": 2,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Enemy_Death.png",
+					"region": {
+						"x": 33,
+						"y": 159,
+						"w": 29,
+						"h": 23
+					},
+					"margin": {
+						"x": 1,
+						"y": 9,
+						"w": 3,
+						"h": 9
+					}
+				},
+				{
+					"filename": "Player_Running_01.png",
+					"region": {
+						"x": 1,
+						"y": 168,
+						"w": 28,
+						"h": 29
+					},
+					"margin": {
+						"x": 2,
+						"y": 3,
+						"w": 4,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Player_Jumping_01.png",
+					"region": {
+						"x": 31,
+						"y": 184,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Player_Jumping_02.png",
+					"region": {
+						"x": 1,
+						"y": 199,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Player_Jumping_03.png",
+					"region": {
+						"x": 27,
+						"y": 215,
+						"w": 24,
+						"h": 29
+					},
+					"margin": {
+						"x": 4,
+						"y": 3,
+						"w": 8,
+						"h": 3
+					}
+				},
+				{
+					"filename": "Flag_2.png",
+					"region": {
+						"x": 1,
+						"y": 230,
+						"w": 22,
+						"h": 32
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 10,
+						"h": 0
+					}
+				},
+				{
+					"filename": "Enemy_base.png",
+					"region": {
+						"x": 1,
+						"y": 264,
+						"w": 21,
+						"h": 16
+					},
+					"margin": {
+						"x": 4,
+						"y": 16,
+						"w": 11,
+						"h": 16
+					}
+				},
+				{
+					"filename": "Enemy_Running.png",
+					"region": {
+						"x": 24,
+						"y": 264,
+						"w": 21,
+						"h": 16
+					},
+					"margin": {
+						"x": 4,
+						"y": 16,
+						"w": 11,
+						"h": 16
+					}
+				},
+				{
+					"filename": "Flag_1.png",
+					"region": {
+						"x": 47,
+						"y": 246,
+						"w": 12,
+						"h": 32
+					},
+					"margin": {
+						"x": 10,
+						"y": 0,
+						"w": 20,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:16b42b81c6ebd74bc923b7621b44d6e2:c2994a43b56a23ca5223d248daf9cfe9:b476a0b765120c4618d8e49c5863b5b3$"
+	}
+}

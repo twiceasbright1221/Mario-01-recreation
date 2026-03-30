@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c538xdqptqtsy"]
+
+[ext_resource type="Script" uid="uid://kctqucbd43u1" path="res://cutscene_outro.gd" id="1_lxano"]
+[ext_resource type="Texture2D" uid="uid://y065g1c8yu0o" path="res://Sprites/Player_Base.png" id="2_mjl7a"]
+
+[node name="Cutscene_Outro" type="Node" unique_id=1397942136]
+script = ExtResource("1_lxano")
+
+[node name="BackGround" type="ColorRect" parent="." unique_id=1688214528]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=839723867]
+position = Vector2(110, 112)
+scale = Vector2(3, 3)
+texture = ExtResource("2_mjl7a")
+
+[node name="StoryLabel" type="Label" parent="." unique_id=1627176474]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -90.0
+offset_right = 168.0
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "You have made it back home with your flowers
+you have a nice rest of your day"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

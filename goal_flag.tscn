@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://y04wqy434yif"]
+
+[ext_resource type="Script" uid="uid://dbm3o3kjhwxv2" path="res://goal_flag.gd" id="1_e4xvr"]
+[ext_resource type="Texture2D" uid="uid://clk16u4j07xlw" path="res://Sprites/Flag_1.png" id="2_kfteq"]
+[ext_resource type="Texture2D" uid="uid://rapf40gki28a" path="res://Sprites/Flag_2.png" id="3_6suqh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c1dxo"]
+size = Vector2(32, 148)
+
+[node name="GoalFlag" type="Area2D" unique_id=497617565]
+script = ExtResource("1_e4xvr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1913074700]
+texture = ExtResource("2_kfteq")
+offset = Vector2(0, -32)
+
+[node name="FlagTop" type="Sprite2D" parent="." unique_id=673075242]
+texture = ExtResource("3_6suqh")
+offset = Vector2(0, -64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1767991288]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_c1dxo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
